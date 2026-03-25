@@ -1,0 +1,27 @@
+# Runtime / local state
+.openclaw/
+.clawhub/
+memory/
+reports/
+
+# Node
+node_modules/
+
+# Secrets / local notes
+TOOLS.md
+USER.md
+SOUL.md
+IDENTITY.md
+HEARTBEAT.md
+BOOTSTRAP.md
+AGENTS.md
+
+# Archives / temp
+*.zip
+temp_config.json
+
+# Logs
+*.log
+
+# OS/editor
+.DS_Store
